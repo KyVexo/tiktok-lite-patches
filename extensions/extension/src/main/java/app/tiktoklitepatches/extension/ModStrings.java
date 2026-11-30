@@ -15,7 +15,8 @@ final class ModStrings {
         APPEARANCE, EXACT_COUNTS_TITLE, EXACT_COUNTS_DESCRIPTION, ACCENT_COLOR, ACCENT_DEFAULT, ACCENT_CUSTOM, ACCENT_INVALID,
         PLAYBACK, STOP_LOOPING_TITLE, STOP_LOOPING_DESCRIPTION, SEEKBAR_TITLE, SEEKBAR_DESCRIPTION,
         PRIVACY, PROFILE_SUGGESTIONS_TITLE, PROFILE_SUGGESTIONS_DESCRIPTION, INBOX_STORY_TRAY_TITLE, INBOX_STORY_TRAY_DESCRIPTION, STARTUP_PAUSE_TITLE, STARTUP_PAUSE_DESCRIPTION, HIDE_AI_LABELED, AI_LABELED_DESCRIPTION, SKIP_SEARCH_HISTORY_TITLE, SKIP_SEARCH_HISTORY_DESCRIPTION,
-        DOUBLE_TAP_TITLE, DOUBLE_TAP_DESCRIPTION, REMEMBER_SPEED_TITLE, REMEMBER_SPEED_DESCRIPTION
+        DOUBLE_TAP_TITLE, DOUBLE_TAP_DESCRIPTION, REMEMBER_SPEED_TITLE, REMEMBER_SPEED_DESCRIPTION,
+        REMEMBER_CLEAR_TITLE, REMEMBER_CLEAR_DESCRIPTION
     }
 
     private final Locale locale;
@@ -46,7 +47,8 @@ final class ModStrings {
                         "Ocultar publicaciones etiquetadas como IA", "Oculta publicaciones que TikTok marca como generadas por IA.",
                         "No guardar búsquedas recientes", "Evita guardar nuevas consultas en el historial local.",
                         "Doble toque para pausar o reanudar", "Toca dos veces el video para pausar o reanudar. Usa el corazón para dar Me gusta.",
-                        "Recordar velocidad de reproducción", "Restaura la última velocidad elegida al volver a abrir TikTok Lite.");
+                        "Recordar velocidad de reproducción", "Restaura la última velocidad elegida al volver a abrir TikTok Lite.",
+                        "Recordar Despejar pantalla", "Mantiene la pantalla despejada al pasar a otro video en Para ti.");
             case "pt":
                 return new ModStrings(locale, "Configurações do mod", "Feed", "Ocultar anúncios",
                         "Filtra publicações identificadas como anúncios.", "Anúncios filtrados nesta sessão  ·  %,d",
@@ -64,7 +66,8 @@ final class ModStrings {
                         "Ocultar publicações marcadas como IA", "Oculta publicações que o TikTok marca como geradas por IA.",
                         "Não salvar pesquisas recentes", "Evita salvar novas consultas no histórico local.",
                         "Toque duplo para pausar ou retomar", "Toque duas vezes no vídeo para pausar ou retomar. Use o coração para curtir.",
-                        "Lembrar velocidade de reprodução", "Restaura a última velocidade escolhida ao reabrir o TikTok Lite.");
+                        "Lembrar velocidade de reprodução", "Restaura a última velocidade escolhida ao reabrir o TikTok Lite.",
+                        "Lembrar tela limpa", "Mantém a tela limpa ao passar para outro vídeo em Para você.");
             case "fr":
                 return new ModStrings(locale, "Paramètres du mod", "Fil", "Masquer les publicités",
                         "Filtre les publications identifiées comme publicités.", "Publicités filtrées pendant cette session  ·  %,d",
@@ -82,7 +85,8 @@ final class ModStrings {
                         "Masquer les publications signalées comme IA", "Masque les publications que TikTok signale comme générées par IA.",
                         "Ne pas enregistrer les recherches récentes", "Empêche l’enregistrement des nouvelles recherches dans l’historique local.",
                         "Double toucher pour mettre en pause ou reprendre", "Touchez deux fois la vidéo pour mettre en pause ou reprendre. Utilisez le cœur pour aimer.",
-                        "Mémoriser la vitesse de lecture", "Rétablit la dernière vitesse choisie à la réouverture de TikTok Lite.");
+                        "Mémoriser la vitesse de lecture", "Rétablit la dernière vitesse choisie à la réouverture de TikTok Lite.",
+                        "Mémoriser l’écran dégagé", "Garde l’écran dégagé en passant à une autre vidéo dans Pour toi.");
             case "de":
                 return new ModStrings(locale, "Mod-Einstellungen", "Feed", "Werbung ausblenden",
                         "Filtert Beiträge, die als Werbung gekennzeichnet sind.", "Gefilterte Anzeigen in dieser Sitzung  ·  %,d",
@@ -100,7 +104,8 @@ final class ModStrings {
                         "Als KI-generiert markierte Beiträge ausblenden", "Blendet Beiträge aus, die TikTok als KI-generiert kennzeichnet.",
                         "Letzte Suchanfragen nicht speichern", "Speichert neue Suchanfragen nicht im lokalen Verlauf.",
                         "Doppeltippen zum Pausieren oder Fortsetzen", "Tippe zweimal auf das Video, um es zu pausieren oder fortzusetzen. Nutze das Herz zum Liken.",
-                        "Wiedergabegeschwindigkeit merken", "Stellt beim Öffnen von TikTok Lite die zuletzt gewählte Geschwindigkeit wieder her.");
+                        "Wiedergabegeschwindigkeit merken", "Stellt beim Öffnen von TikTok Lite die zuletzt gewählte Geschwindigkeit wieder her.",
+                        "Freie Ansicht merken", "Behält die freie Ansicht beim Wechsel zum nächsten Video in Für dich bei.");
             case "it":
                 return new ModStrings(locale, "Impostazioni del mod", "Feed", "Nascondi gli annunci",
                         "Filtra i post identificati come annunci.", "Annunci filtrati in questa sessione  ·  %,d",
@@ -118,7 +123,8 @@ final class ModStrings {
                         "Nascondi i post etichettati come IA", "Nasconde i post che TikTok contrassegna come generati dall’IA.",
                         "Non salvare le ricerche recenti", "Impedisce di salvare nuove ricerche nella cronologia locale.",
                         "Doppio tocco per mettere in pausa o riprendere", "Tocca due volte il video per mettere in pausa o riprendere. Usa il cuore per mettere Mi piace.",
-                        "Ricorda velocità di riproduzione", "Ripristina l’ultima velocità scelta alla riapertura di TikTok Lite.");
+                        "Ricorda velocità di riproduzione", "Ripristina l’ultima velocità scelta alla riapertura di TikTok Lite.",
+                        "Ricorda schermo pulito", "Mantiene lo schermo pulito quando passi a un altro video in Per te.");
             case "id":
             case "in":
                 return new ModStrings(locale, "Pengaturan mod", "Feed", "Sembunyikan iklan",
@@ -137,7 +143,8 @@ final class ModStrings {
                         "Sembunyikan postingan berlabel AI", "Sembunyikan postingan yang ditandai TikTok sebagai buatan AI.",
                         "Jangan simpan pencarian terbaru", "Mencegah pencarian baru disimpan dalam riwayat lokal.",
                         "Ketuk dua kali untuk menjeda atau melanjutkan", "Ketuk video dua kali untuk menjeda atau melanjutkan. Gunakan ikon hati untuk menyukai.",
-                        "Ingat kecepatan pemutaran", "Memulihkan kecepatan terakhir saat TikTok Lite dibuka kembali.");
+                        "Ingat kecepatan pemutaran", "Memulihkan kecepatan terakhir saat TikTok Lite dibuka kembali.",
+                        "Ingat tampilan bersih", "Mempertahankan tampilan bersih saat beralih video di Untuk Anda.");
             case "ja":
                 return new ModStrings(locale, "Mod設定", "フィード", "広告を非表示",
                         "広告として識別された投稿を除外します。", "このセッションで除外した広告  ·  %,d",
@@ -155,7 +162,8 @@ final class ModStrings {
                         "AIラベル付きの投稿を非表示", "TikTokがAI生成と表示する投稿を非表示にします。",
                         "最近の検索を保存しない", "新しい検索をローカルの履歴に保存しません。",
                         "ダブルタップで一時停止・再開", "動画をダブルタップして一時停止または再開します。いいねにはハートを使います。",
-                        "再生速度を記憶", "TikTok Lite を開き直すと最後に選んだ再生速度に戻します。");
+                        "再生速度を記憶", "TikTok Lite を開き直すと最後に選んだ再生速度に戻します。",
+                        "クリア表示を保持", "おすすめで次の動画に移ってもクリア表示を保持します。");
             default:
                 return new ModStrings(Locale.ENGLISH, "Mod settings", "Feed", "Hide ads",
                         "Filters posts identified as ads.", "Ads filtered this session  ·  %,d",
@@ -173,7 +181,8 @@ final class ModStrings {
                         "Hide AI-labeled posts", "Hides posts that TikTok labels as AI-generated.",
                         "Do not save recent searches", "Prevents new queries from being saved in local history.",
                         "Double tap to pause or resume", "Double tap the video to pause or resume. Use the heart button to like.",
-                        "Remember playback speed", "Restores your last selected speed when you reopen TikTok Lite.");
+                        "Remember playback speed", "Restores your last selected speed when you reopen TikTok Lite.",
+                        "Remember Clear display", "Keeps Clear display on when you scroll to another For You video.");
         }
     }
 

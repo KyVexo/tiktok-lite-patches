@@ -174,6 +174,25 @@ public final class ModSettings {
             new java.util.concurrent.atomic.AtomicBoolean();
 
     static final String DOUBLE_TAP_PLAYBACK = "double_tap_playback";
+    static final String REMEMBER_CLEAR_DISPLAY = "remember_clear_display";
+    private static volatile boolean clearDisplayActive;
+
+    static boolean rememberClearDisplayAvailable() {
+        return false;
+    }
+
+    static boolean rememberClearDisplayEnabled() {
+        SharedPreferences current = preferences;
+        return current != null && current.getBoolean(REMEMBER_CLEAR_DISPLAY, false);
+    }
+
+    public static boolean shouldRestoreClearDisplay() {
+        return clearDisplayActive && rememberClearDisplayEnabled();
+    }
+
+    public static void recordClearDisplay(String reason, boolean active) {
+        if (!"switch_video".equals(reason)) clearDisplayActive = active;
+    }
     static final String REMEMBER_PLAYBACK_SPEED = "remember_playback_speed";
     private static final String PLAYBACK_SPEED = "playback_speed";
     private static final java.util.concurrent.atomic.AtomicBoolean playbackSpeedRestored =

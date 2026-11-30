@@ -122,7 +122,9 @@ public final class ModSettingsActivity extends Activity {
         boolean startupPauseAvailable = ModSettings.startupPauseAvailable();
         boolean doubleTapPlaybackAvailable = ModSettings.doubleTapPlaybackAvailable();
         boolean rememberSpeedAvailable = ModSettings.rememberPlaybackSpeedAvailable();
-        if (loopingAvailable || seekbarAvailable || startupPauseAvailable || doubleTapPlaybackAvailable || rememberSpeedAvailable) {
+        boolean rememberClearAvailable = ModSettings.rememberClearDisplayAvailable();
+        if (loopingAvailable || seekbarAvailable || startupPauseAvailable || doubleTapPlaybackAvailable
+                || rememberSpeedAvailable || rememberClearAvailable) {
             LinearLayout playback = settingsCard(page, strings.get(PLAYBACK));
             if (loopingAvailable) {
                 addSwitch(playback, strings.get(STOP_LOOPING_TITLE), strings.get(STOP_LOOPING_DESCRIPTION),
@@ -143,6 +145,10 @@ public final class ModSettingsActivity extends Activity {
             if (rememberSpeedAvailable) {
                 addSwitch(playback, strings.get(REMEMBER_SPEED_TITLE), strings.get(REMEMBER_SPEED_DESCRIPTION),
                         ModSettings.REMEMBER_PLAYBACK_SPEED, ModSettings.rememberPlaybackSpeedEnabled());
+            }
+            if (rememberClearAvailable) {
+                addSwitch(playback, strings.get(REMEMBER_CLEAR_TITLE), strings.get(REMEMBER_CLEAR_DESCRIPTION),
+                        ModSettings.REMEMBER_CLEAR_DISPLAY, ModSettings.rememberClearDisplayEnabled());
             }
         }
 
