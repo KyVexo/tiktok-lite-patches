@@ -173,6 +173,17 @@ public final class ModSettings {
     private static final java.util.concurrent.atomic.AtomicBoolean startupVideoSeen =
             new java.util.concurrent.atomic.AtomicBoolean();
 
+    static final String DOUBLE_TAP_PLAYBACK = "double_tap_playback";
+
+    static boolean doubleTapPlaybackAvailable() {
+        return false;
+    }
+
+    public static boolean doubleTapPlaybackEnabled() {
+        SharedPreferences current = preferences;
+        return current != null && current.getBoolean(DOUBLE_TAP_PLAYBACK, false);
+    }
+
     static boolean startupPauseAvailable() {
         return false;
     }

@@ -14,7 +14,8 @@ final class ModStrings {
         HIDE_LIVE, LIVE_DESCRIPTION, HIDE_PHOTO_POSTS, PHOTO_POSTS_DESCRIPTION,
         APPEARANCE, EXACT_COUNTS_TITLE, EXACT_COUNTS_DESCRIPTION, ACCENT_COLOR, ACCENT_DEFAULT, ACCENT_CUSTOM, ACCENT_INVALID,
         PLAYBACK, STOP_LOOPING_TITLE, STOP_LOOPING_DESCRIPTION, SEEKBAR_TITLE, SEEKBAR_DESCRIPTION,
-        PRIVACY, PROFILE_SUGGESTIONS_TITLE, PROFILE_SUGGESTIONS_DESCRIPTION, INBOX_STORY_TRAY_TITLE, INBOX_STORY_TRAY_DESCRIPTION, STARTUP_PAUSE_TITLE, STARTUP_PAUSE_DESCRIPTION, HIDE_AI_LABELED, AI_LABELED_DESCRIPTION, SKIP_SEARCH_HISTORY_TITLE, SKIP_SEARCH_HISTORY_DESCRIPTION
+        PRIVACY, PROFILE_SUGGESTIONS_TITLE, PROFILE_SUGGESTIONS_DESCRIPTION, INBOX_STORY_TRAY_TITLE, INBOX_STORY_TRAY_DESCRIPTION, STARTUP_PAUSE_TITLE, STARTUP_PAUSE_DESCRIPTION, HIDE_AI_LABELED, AI_LABELED_DESCRIPTION, SKIP_SEARCH_HISTORY_TITLE, SKIP_SEARCH_HISTORY_DESCRIPTION,
+        DOUBLE_TAP_TITLE, DOUBLE_TAP_DESCRIPTION
     }
 
     private final Locale locale;
@@ -43,7 +44,8 @@ final class ModStrings {
                         "Ocultar bandeja de historias", "Oculta la fila de historias y el botón Crea en Mensajes.",
                         "Pausar el primer video al abrir", "Arranca con el primer video de Para ti en pausa.",
                         "Ocultar publicaciones etiquetadas como IA", "Oculta publicaciones que TikTok marca como generadas por IA.",
-                        "No guardar búsquedas recientes", "Evita guardar nuevas consultas en el historial local.");
+                        "No guardar búsquedas recientes", "Evita guardar nuevas consultas en el historial local.",
+                        "Doble toque para pausar o reanudar", "Toca dos veces el video para pausar o reanudar. Usa el corazón para dar Me gusta.");
             case "pt":
                 return new ModStrings(locale, "Configurações do mod", "Feed", "Ocultar anúncios",
                         "Filtra publicações identificadas como anúncios.", "Anúncios filtrados nesta sessão  ·  %,d",
@@ -59,7 +61,8 @@ final class ModStrings {
                         "Ocultar bandeja de stories", "Oculta a linha de stories e o botão Criar em Mensagens.",
                         "Pausar o primeiro vídeo ao abrir", "Abre com o primeiro vídeo de Para você em pausa.",
                         "Ocultar publicações marcadas como IA", "Oculta publicações que o TikTok marca como geradas por IA.",
-                        "Não salvar pesquisas recentes", "Evita salvar novas consultas no histórico local.");
+                        "Não salvar pesquisas recentes", "Evita salvar novas consultas no histórico local.",
+                        "Toque duplo para pausar ou retomar", "Toque duas vezes no vídeo para pausar ou retomar. Use o coração para curtir.");
             case "fr":
                 return new ModStrings(locale, "Paramètres du mod", "Fil", "Masquer les publicités",
                         "Filtre les publications identifiées comme publicités.", "Publicités filtrées pendant cette session  ·  %,d",
@@ -75,7 +78,8 @@ final class ModStrings {
                         "Masquer le bandeau des stories", "Masque la rangée des stories et le bouton Créer dans les messages.",
                         "Mettre en pause la première vidéo", "Met la première vidéo du fil Pour toi en pause au démarrage.",
                         "Masquer les publications signalées comme IA", "Masque les publications que TikTok signale comme générées par IA.",
-                        "Ne pas enregistrer les recherches récentes", "Empêche l’enregistrement des nouvelles recherches dans l’historique local.");
+                        "Ne pas enregistrer les recherches récentes", "Empêche l’enregistrement des nouvelles recherches dans l’historique local.",
+                        "Double toucher pour mettre en pause ou reprendre", "Touchez deux fois la vidéo pour mettre en pause ou reprendre. Utilisez le cœur pour aimer.");
             case "de":
                 return new ModStrings(locale, "Mod-Einstellungen", "Feed", "Werbung ausblenden",
                         "Filtert Beiträge, die als Werbung gekennzeichnet sind.", "Gefilterte Anzeigen in dieser Sitzung  ·  %,d",
@@ -91,7 +95,8 @@ final class ModStrings {
                         "Story-Leiste ausblenden", "Blendet die Story-Leiste und die Schaltfläche Erstellen in Nachrichten aus.",
                         "Erstes Video beim Start pausieren", "Pausiert beim Start das erste Video in Für dich.",
                         "Als KI-generiert markierte Beiträge ausblenden", "Blendet Beiträge aus, die TikTok als KI-generiert kennzeichnet.",
-                        "Letzte Suchanfragen nicht speichern", "Speichert neue Suchanfragen nicht im lokalen Verlauf.");
+                        "Letzte Suchanfragen nicht speichern", "Speichert neue Suchanfragen nicht im lokalen Verlauf.",
+                        "Doppeltippen zum Pausieren oder Fortsetzen", "Tippe zweimal auf das Video, um es zu pausieren oder fortzusetzen. Nutze das Herz zum Liken.");
             case "it":
                 return new ModStrings(locale, "Impostazioni del mod", "Feed", "Nascondi gli annunci",
                         "Filtra i post identificati come annunci.", "Annunci filtrati in questa sessione  ·  %,d",
@@ -107,7 +112,8 @@ final class ModStrings {
                         "Nascondi la barra delle storie", "Nasconde la riga delle storie e il pulsante Crea nei messaggi.",
                         "Metti in pausa il primo video", "All’avvio mette in pausa il primo video in Per te.",
                         "Nascondi i post etichettati come IA", "Nasconde i post che TikTok contrassegna come generati dall’IA.",
-                        "Non salvare le ricerche recenti", "Impedisce di salvare nuove ricerche nella cronologia locale.");
+                        "Non salvare le ricerche recenti", "Impedisce di salvare nuove ricerche nella cronologia locale.",
+                        "Doppio tocco per mettere in pausa o riprendere", "Tocca due volte il video per mettere in pausa o riprendere. Usa il cuore per mettere Mi piace.");
             case "id":
             case "in":
                 return new ModStrings(locale, "Pengaturan mod", "Feed", "Sembunyikan iklan",
@@ -124,7 +130,8 @@ final class ModStrings {
                         "Sembunyikan bilah cerita", "Sembunyikan baris cerita dan tombol Buat di Pesan.",
                         "Jeda video pertama saat dibuka", "Menjeda video pertama di Untuk Anda saat aplikasi dibuka.",
                         "Sembunyikan postingan berlabel AI", "Sembunyikan postingan yang ditandai TikTok sebagai buatan AI.",
-                        "Jangan simpan pencarian terbaru", "Mencegah pencarian baru disimpan dalam riwayat lokal.");
+                        "Jangan simpan pencarian terbaru", "Mencegah pencarian baru disimpan dalam riwayat lokal.",
+                        "Ketuk dua kali untuk menjeda atau melanjutkan", "Ketuk video dua kali untuk menjeda atau melanjutkan. Gunakan ikon hati untuk menyukai.");
             case "ja":
                 return new ModStrings(locale, "Mod設定", "フィード", "広告を非表示",
                         "広告として識別された投稿を除外します。", "このセッションで除外した広告  ·  %,d",
@@ -140,7 +147,8 @@ final class ModStrings {
                         "ストーリートレイを非表示", "メッセージのストーリー欄と作成ボタンを非表示にします。",
                         "起動時に最初の動画を一時停止", "起動時に「おすすめ」の最初の動画を一時停止します。",
                         "AIラベル付きの投稿を非表示", "TikTokがAI生成と表示する投稿を非表示にします。",
-                        "最近の検索を保存しない", "新しい検索をローカルの履歴に保存しません。");
+                        "最近の検索を保存しない", "新しい検索をローカルの履歴に保存しません。",
+                        "ダブルタップで一時停止・再開", "動画をダブルタップして一時停止または再開します。いいねにはハートを使います。");
             default:
                 return new ModStrings(Locale.ENGLISH, "Mod settings", "Feed", "Hide ads",
                         "Filters posts identified as ads.", "Ads filtered this session  ·  %,d",
@@ -156,7 +164,8 @@ final class ModStrings {
                         "Hide story tray", "Hides the stories row and Create button in Inbox.",
                         "Pause first video on launch", "Pauses the first For You video at startup.",
                         "Hide AI-labeled posts", "Hides posts that TikTok labels as AI-generated.",
-                        "Do not save recent searches", "Prevents new queries from being saved in local history.");
+                        "Do not save recent searches", "Prevents new queries from being saved in local history.",
+                        "Double tap to pause or resume", "Double tap the video to pause or resume. Use the heart button to like.");
         }
     }
 

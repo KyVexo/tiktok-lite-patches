@@ -120,7 +120,8 @@ public final class ModSettingsActivity extends Activity {
         boolean loopingAvailable = ModSettings.stopVideoLoopingAvailable();
         boolean seekbarAvailable = ModSettings.seekbarAvailable();
         boolean startupPauseAvailable = ModSettings.startupPauseAvailable();
-        if (loopingAvailable || seekbarAvailable || startupPauseAvailable) {
+        boolean doubleTapPlaybackAvailable = ModSettings.doubleTapPlaybackAvailable();
+        if (loopingAvailable || seekbarAvailable || startupPauseAvailable || doubleTapPlaybackAvailable) {
             LinearLayout playback = settingsCard(page, strings.get(PLAYBACK));
             if (loopingAvailable) {
                 addSwitch(playback, strings.get(STOP_LOOPING_TITLE), strings.get(STOP_LOOPING_DESCRIPTION),
@@ -133,6 +134,10 @@ public final class ModSettingsActivity extends Activity {
             if (startupPauseAvailable) {
                 addSwitch(playback, strings.get(STARTUP_PAUSE_TITLE), strings.get(STARTUP_PAUSE_DESCRIPTION),
                         ModSettings.PAUSE_FIRST_VIDEO, ModSettings.startupPauseEnabled());
+            }
+            if (doubleTapPlaybackAvailable) {
+                addSwitch(playback, strings.get(DOUBLE_TAP_TITLE), strings.get(DOUBLE_TAP_DESCRIPTION),
+                        ModSettings.DOUBLE_TAP_PLAYBACK, ModSettings.doubleTapPlaybackEnabled());
             }
         }
 
