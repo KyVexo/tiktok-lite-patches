@@ -174,6 +174,37 @@ public final class ModSettings {
             new java.util.concurrent.atomic.AtomicBoolean();
 
     static final String DOUBLE_TAP_PLAYBACK = "double_tap_playback";
+    static final String REMEMBER_PLAYBACK_SPEED = "remember_playback_speed";
+    private static final String PLAYBACK_SPEED = "playback_speed";
+    private static final java.util.concurrent.atomic.AtomicBoolean playbackSpeedRestored =
+            new java.util.concurrent.atomic.AtomicBoolean();
+
+    static boolean rememberPlaybackSpeedAvailable() {
+        return false;
+    }
+
+    static boolean rememberPlaybackSpeedEnabled() {
+        SharedPreferences current = preferences;
+        return current != null && current.getBoolean(REMEMBER_PLAYBACK_SPEED, false);
+    }
+
+    public static void savePlaybackSpeed(float speed) {
+        if (rememberPlaybackSpeedEnabled() && supportedPlaybackSpeed(speed)) {
+            preferences.edit().putFloat(PLAYBACK_SPEED, speed).apply();
+        }
+    }
+
+    public static Float takeRestoredPlaybackSpeed(View player) {
+        if (player == null || playbackSpeedRestored.get()) return null;
+        initializePreferences(player.getContext());
+        if (!playbackSpeedRestored.compareAndSet(false, true) || !rememberPlaybackSpeedEnabled()) return null;
+        float speed = preferences.getFloat(PLAYBACK_SPEED, 1f);
+        return supportedPlaybackSpeed(speed) ? speed : null;
+    }
+
+    private static boolean supportedPlaybackSpeed(float speed) {
+        return speed == 0.5f || speed == 1f || speed == 1.5f || speed == 2f;
+    }
 
     static boolean doubleTapPlaybackAvailable() {
         return false;
